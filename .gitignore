@@ -1,0 +1,26 @@
+# Unreal-generated files
+**/Binaries/
+**/Intermediate/
+**/Saved/
+**/DerivedDataCache/
+**/Build/Receipts/
+*.dll
+*.pdb
+*.modules
+*.target
+*.obj
+*.lib
+*.exe
+*.uasset
+*.umap
+*.uproject
+*.sln
+*.vcxproj*
+.vs/
+.idea/
+.vscode/
+*.user
+*.log
+*.zip
+.DS_Store
+Thumbs.db
